@@ -1,0 +1,35 @@
+TRUNCATE TABLE CUSTOMERS;
+GO
+
+BULK INSERT CUSTOMERS
+FROM 'C:\SQL\DataAnalytics\Datasets\CUSTOMERS.csv'-------Path for CSV file
+WITH (
+	FIRSTROW = 2,
+	FIELDTERMINATOR = ',',
+	TABLOCK
+);
+GO
+
+TRUNCATE TABLE PRODUCTS;
+GO
+
+BULK INSERT PRODUCTS
+FROM 'C:\SQL\DataAnalytics\Datasets\PRODUCTS.csv'------------Path for CSV file
+WITH (
+	FIRSTROW = 2,
+	FIELDTERMINATOR = ',',
+	TABLOCK
+);
+GO
+
+TRUNCATE TABLE SALES;
+GO
+
+BULK INSERT PRODUCTS
+FROM 'C:\SQL\DataAnalytics\Datasets\SALES.csv'-----------Path for CSV file
+WITH (
+	FIRSTROW = 2,
+	FIELDTERMINATOR = ',',
+	TABLOCK
+);
+GO

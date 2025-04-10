@@ -1,0 +1,46 @@
+-- Create Schemas and Tables
+
+CREATE SCHEMA dataanalysis;
+GO
+
+CREATE TABLE CUSTOMERS(
+	CUSTOMER_SERIAL_NO int,
+	CUSTOMER_ID int,
+	CUSTOMER_REGISTRATION_NUMBER nvarchar(50),
+	FIRST_NAME nvarchar(50),
+	LAST_NAME nvarchar(50),
+	COUNTRY nvarchar(50),
+	MARITAL_STATUS nvarchar(50),
+	GENDER nvarchar(50),
+	DATE_OF_BIRTH date,
+	CREATED_DATE date
+);
+GO
+
+CREATE TABLE PRODUCTS(
+	PRODUCT_SERIAL_NO int ,
+	PRODUCT_ID int ,
+	PRODUCT_REGISTRATION_NUMBER nvarchar(50) ,
+	PRODUCT_NAME nvarchar(50) ,
+	CATEGORY_ID nvarchar(50) ,
+	CATEGORY nvarchar(50) ,
+	SUB_CATEGORY nvarchar(50) ,
+	MAINTENANCE_REQUIRED nvarchar(50) ,
+	PRICE int,
+	PRODUCT_TYPE nvarchar(50),
+	START_DATE date 
+);
+GO
+
+CREATE TABLE SALES(
+	ORDER_NUMBER nvarchar(50),
+	PRODUCT_SERIAL_NO int,
+	CUSTOMER_SERIAL_NO int,
+	ORDER_DATE date,
+	SHIPPING_DATE date,
+	DUE_DATE date,
+	SALES_AMOUNT int,
+	QUANTITY tinyint,
+	PRICE int 
+);
+GO
